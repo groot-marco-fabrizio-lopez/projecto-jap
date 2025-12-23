@@ -1,0 +1,279 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* === NAVBAR === */
+#navbar1 .navbar-brand,
+#navbar1 .nav-link,
+#navbar1 .btn {
+  font-weight: 400;
+}
+
+#navbar1 a.navbar-brand {
+  color: #000 ;
+  font-size: 1.4rem;
+}
+
+#navbar1 .nav-link {
+  color: #000 ;
+  transition: color 0.2s ease;
+}
+
+#navbar1 .nav-link:hover {
+  color: #555 ;
+}
+
+/* Paginación justo encima del footer */
+nav[aria-label="Paginación de productos"] {
+  margin-top: 20px;
+  margin-bottom: 0;
+}
+
+/* Footer pegado a la paginación, sin espacio extra */
+footer.text-muted {
+  margin-top: 0;
+  text-align: center;
+}
+
+/* === SECCIÓN PRINCIPAL === */
+section.py-5 {
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important;
+}
+
+/* Imagen principal */
+.main-img {
+  border-radius: 10px;
+  width: 100%;
+  height: auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Miniaturas */
+.thumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.thumb {
+  width: 70px;
+  height: 70px;
+  border-radius: 8px;
+  cursor: pointer;
+  object-fit: cover;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.thumb:hover {
+  transform: scale(1.05);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* === INFORMACIÓN DEL PRODUCTO === */
+#product-name {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+#product-price {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+#product-oldprice {
+  color: #999;
+  font-size: 1rem;
+  margin-right: 8px;
+}
+
+#product-description {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* === COMENTARIOS === */
+#rating {
+  border-radius: 12px;
+  padding: 20px;
+  margin: 40px auto;
+  max-width: 800px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.comment {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.comment strong {
+  color: #222;
+}
+
+.comment p {
+  margin: 5px 0;
+}
+
+.fa-star {
+  color: #ddd;
+}
+
+.fa-star.checked {
+  color: #ffbf00;
+}
+
+.checked {
+  color: gold;
+}
+
+#rating {
+  margin: 2rem auto;
+  max-width: 700px;
+}
+
+.comment {
+  background: #fafafa;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.container h3{
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+
+
+/* Promedio */
+#promedio-texto {
+  text-align: center;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+/* === PRODUCTOS RECOMENDADOS === */
+#SectionRecomendados {
+  padding: 50px 0;
+}
+
+
+#SectionRecomendados h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+#containerRecomendados .card {
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+#containerRecomendados .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.stars {
+  font-size: 1.2rem;
+  color: #ccc;
+}
+
+.star.checked {
+  color: #ffbf00;
+}
+
+.comment .stars {
+  margin-bottom: 6px;
+}
+
+#promedio-texto .stars {
+  font-size: 1.4rem;
+}
+
+
+
+/* === FOOTER === */
+footer {
+  padding: 15px 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #000;
+}
+
+footer a {
+  color: #0056b3;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+
+}
+.profile-pic-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-pic-container {
+  position: relative;
+  width: 50px;
+  height: 50px;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #0d6efd;
+  transition: transform 0.3s ease;
+}
+
+
+.upload-overlay {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-pic-container:hover .upload-overlay {
+  opacity: 1;
+}
+
+.upload-icon {
+  color: white;
+  font-size: 20px;
+  padding: 6px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.mensaje-exito {
+ background-color: #d4edda;
+ color: #155724;
+ padding: 15px;
+ border: 1px solid #c3e6cb;
+ border-radius: 5px;
+margin: 20px;
+display: none;
+animation: fadeIn 1.0s;
+ }
+        
+ @keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+   }
